@@ -49,13 +49,15 @@ No `<all_urls>`. No `tabs` permission. No data leaves your browser.
 Tracked one commit per step against the brief:
 
 - [x] Step 1 — Manifest, permissions, basic service worker, hardcoded block proves redirect.
-- [ ] Step 2 — Override page with random statement from `statements.json`.
-- [ ] Step 3 — Schedule logic, alarms, dynamic rule registration.
-- [ ] Step 4 — Options page (schedule editor, library toggles, custom statements).
-- [ ] Step 5 — Cool-off and override flow.
-- [ ] Step 6 — Popup, icon states.
-- [ ] Step 7 — Polish, listing copy, screenshots.
+- [x] Step 2 — Override page with random statement from `statements.json`.
+- [x] Step 3 — Schedule logic, alarms, dynamic rule registration.
+- [x] Step 4 — Options page (schedule editor, library toggles, custom statements).
+- [x] Step 5 — Cool-off and override flow.
+- [x] Step 6 — Popup, icon states.
+- [x] Step 7 — Listing copy. Production icons + screenshots still required for submission.
 - [ ] Submission — Chrome Web Store.
+
+See `marketing/listing.md` for the Web Store copy and pre-submit checklist.
 
 ## Privacy
 
