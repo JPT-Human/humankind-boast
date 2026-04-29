@@ -2,15 +2,44 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Boast — Settings</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif; padding: 3rem; max-width: 36rem; color: #0F172A; }
-    h1 { font-weight: 600; font-size: 1.75rem; letter-spacing: -0.01em; margin: 0 0 1rem; }
-    p { color: #3E4C5E; line-height: 1.6; }
-  </style>
+  <link rel="stylesheet" href="options.css">
 </head>
 <body>
-  <h1>Boast settings</h1>
-  <p>Real settings UI lands in step 4 of the build sequence.</p>
+  <header class="masthead">
+    <p class="mark">boast</p>
+    <a href="https://thehumankind.co/boast/" target="_blank" rel="noopener" class="attribution">by Human Kind</a>
+  </header>
+
+  <main class="page">
+    <section class="block">
+      <h2>When should LinkedIn be off limits?</h2>
+      <p class="hint">Default is weekdays, nine to twelve and one to five. Change a window, add a new one, or split days however you want. Changes save as you make them.</p>
+      <div id="schedule" class="schedule" aria-live="polite"></div>
+    </section>
+
+    <section class="block">
+      <h2>What gets shown when you open LinkedIn anyway?</h2>
+      <p class="hint">Disable the lines that don't land. The rest rotate at random when a block window catches you out.</p>
+      <div id="library" class="library" aria-live="polite"></div>
+    </section>
+
+    <section class="block">
+      <h2>Your own lines</h2>
+      <p class="hint">Write something that will land for you specifically. They rotate in alongside the originals.</p>
+      <div id="custom" class="custom" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="footnote">
+    <p>Boast is a side product of <a href="https://thehumankind.co/" target="_blank" rel="noopener">Human Kind</a>. Free, ad-free, your data stays on your device.</p>
+    <p class="links">
+      <a href="https://thehumankind.co/boast/privacy/" target="_blank" rel="noopener">Privacy</a>
+      <a href="https://thehumankind.co/boast/support/" target="_blank" rel="noopener">Support</a>
+    </p>
+  </footer>
+
+  <script type="module" src="options.js"></script>
 </body>
 </html>
