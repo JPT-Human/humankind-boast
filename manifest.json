@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Boast",
+  "version": "0.1.0",
+  "description": "Blocks LinkedIn during the hours you said you would be working. A focus tool with a sense of humour.",
+  "author": "Human Kind",
+  "homepage_url": "https://thehumankind.co/boast/",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://*.linkedin.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Boast",
+    "default_icon": {
+      "16": "icons/16.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked/blocked.html"],
+      "matches": ["https://*.linkedin.com/*"]
+    }
+  ]
+}
