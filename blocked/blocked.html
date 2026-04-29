@@ -4,28 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Boast</title>
-  <style>
-    html, body { margin: 0; padding: 0; height: 100%; }
-    body {
-      background: #000;
-      color: #fff;
-      font-family: -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 4rem;
-    }
-    main { max-width: 32rem; text-align: left; }
-    h1 { font-size: 0.9rem; letter-spacing: 0.12em; text-transform: lowercase; font-weight: 600; margin: 0 0 1.5rem; opacity: 0.6; }
-    p.statement { font-size: 2rem; line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; margin: 0; }
-    p.note { margin-top: 4rem; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.4); }
-  </style>
+  <link rel="stylesheet" href="blocked.css">
 </head>
 <body>
-  <main>
-    <h1>boast</h1>
-    <p class="statement">Step 1 placeholder. The real override page lands in step 2.</p>
-    <p class="note">You set this up yourself.</p>
+  <main class="boast">
+    <p class="boast__statement" id="statement"></p>
+    <footer class="boast__footer">
+      <span class="boast__mark">boast</span>
+      <span class="boast__tagline" id="tagline"></span>
+    </footer>
   </main>
+  <script type="module" src="blocked.js"></script>
 </body>
 </html>
