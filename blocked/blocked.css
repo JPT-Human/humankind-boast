@@ -71,10 +71,10 @@ html, body {
 }
 
 .boast__mark {
-  font-size: 1.125rem;
-  font-weight: 600;
-  text-transform: lowercase;
-  letter-spacing: -0.02em;
+  height: 1.5rem;
+  width: auto;
+  display: block;
+  border-radius: 0.25rem;
 }
 
 .boast__tagline {
