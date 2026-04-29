@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../popup/popup.css">
+  <style>
+    /* For screenshot capture, give the popup a faint backdrop so the white
+       chrome of the popup is distinguishable from the page background. */
+    body { background: #F1F5F9; padding: 1.25rem; margin: 0; }
+    .popup-frame {
+      box-shadow: 0 18px 40px -16px rgba(15, 23, 42, 0.18);
+      border-radius: 8px;
+      overflow: hidden;
+      width: 240px;
+      background: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="popup-frame">
+    <div class="popup">
+      <p class="popup__status" id="status">…</p>
+      <a class="popup__link" href="#" id="settings-link">Settings</a>
+    </div>
+  </div>
+
+  <script src="_mock-chrome.js"></script>
+  <script type="module" src="../popup/popup.js"></script>
+</body>
+</html>

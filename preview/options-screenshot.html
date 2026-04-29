@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boast — Settings (preview)</title>
+  <link rel="stylesheet" href="../options/options.css">
+</head>
+<body>
+  <header class="masthead">
+    <img src="../assets/wordmark.png" alt="Boast" class="mark">
+    <a href="https://thehumankind.co/boast/" class="attribution">by Human Kind</a>
+  </header>
+
+  <main class="page">
+    <section class="block">
+      <h2>When should LinkedIn be off limits?</h2>
+      <p class="hint">Default is weekdays, nine to twelve and one to five. Change a window, add a new one, or split days however you want. Changes save as you make them.</p>
+      <div id="schedule" class="schedule"></div>
+    </section>
+
+    <section class="block">
+      <h2>What gets shown when you open LinkedIn anyway?</h2>
+      <p class="hint">Disable the lines that don't land. The rest rotate at random when a block window catches you out.</p>
+      <div id="library" class="library"></div>
+    </section>
+
+    <section class="block">
+      <h2>Your own lines</h2>
+      <p class="hint">Write something that will land for you specifically. They rotate in alongside the originals.</p>
+      <div id="custom" class="custom"></div>
+    </section>
+  </main>
+
+  <footer class="footnote">
+    <p>Boast is a side product of <a href="https://thehumankind.co/">Human Kind</a>. Free, ad-free, your data stays on your device.</p>
+    <p class="links">
+      <a href="https://thehumankind.co/boast/privacy/">Privacy</a>
+      <a href="https://thehumankind.co/boast/support/">Support</a>
+    </p>
+  </footer>
+
+  <script src="_mock-chrome.js"></script>
+  <script type="module" src="../options/options.js"></script>
+  <script>
+    // For ?only=library, hide the other sections so the library is centered.
+    addEventListener("load", () => {
+      setTimeout(() => {
+        const only = new URLSearchParams(location.search).get("only");
+        if (only === "library") {
+          document.querySelectorAll(".block").forEach((el, i) => {
+            if (i !== 1) el.style.display = "none";
+          });
+          document.querySelector(".footnote")?.style.setProperty("display", "none");
+        }
+      }, 800);
+    });
+  </script>
+</body>
+</html>

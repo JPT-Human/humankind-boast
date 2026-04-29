@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boast (preview)</title>
+  <link rel="stylesheet" href="../blocked/blocked.css">
+  <style>
+    /* Disable fade-in animation so the screenshot captures the final state. */
+    .boast__statement, .boast__footer, .boast__override { animation: none !important; }
+    /* Hide-button mode for the hero marketing shot. */
+    body.hide-button .boast__override { visibility: hidden; }
+  </style>
+</head>
+<body>
+  <script>
+    if (new URLSearchParams(location.search).get("hide") === "button") {
+      document.documentElement.classList.add("ready");
+      document.addEventListener("DOMContentLoaded", () => document.body.classList.add("hide-button"));
+    }
+  </script>
+  <main class="boast">
+    <p class="boast__statement">You are not a personal brand. You are a person.</p>
+
+    <div class="boast__override">
+      <button type="button" class="boast__override-btn">Let me through anyway</button>
+    </div>
+
+    <footer class="boast__footer">
+      <img src="../assets/wordmark.png" alt="Boast" class="boast__mark">
+      <span class="boast__tagline">You set this up yourself.</span>
+    </footer>
+  </main>
+</body>
+</html>
