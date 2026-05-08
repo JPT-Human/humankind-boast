@@ -2,6 +2,8 @@
 
 Source of truth for the submission. Update here, paste into the developer dashboard.
 
+The extension source is public at [github.com/JPT-Human/humankind-boast](https://github.com/JPT-Human/humankind-boast).
+
 ## Name
 
 Boast

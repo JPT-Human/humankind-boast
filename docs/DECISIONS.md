@@ -70,6 +70,12 @@ The brief specified a "small footer line confirming this is Boast and the user s
 
 The repo is local-only by intent. Pushing to a public GitHub repo invites issues and PRs from strangers before v1 has been validated against real users. Pushing to a private GitHub repo is fine and gives backup, but the call hadn't been made by the owner yet at v0.1.0 release time. **Open question: push to `JPT-Human/humankind-boast` (private) before or after first public reviews land?**
 
+*Resolved 2026-05-06, see entry below.*
+
+## 2026-05-06 — Pushed to public GitHub at JPT-Human/humankind-boast
+
+The launch raised the question of how to respond to "is this safe?" claims from people seeing the install dialog warnings (Chrome's stock "read your data on linkedin.com" + "block content on any page"). Web Store approval is necessary but not sufficient for that crowd; the strongest answer is "the source is public, audit it." Public was chosen over private for that reason. SECURITY.md added at the same time, listing scope, reporting channel, what's in/out. Branch protection on `main` blocks force-push and deletion. Issues are enabled; PRs are not actively solicited but won't be refused. The repo's public commit history was audited before push for secrets, client references, and cross-repo leakage; nothing flagged. The other six JPT-Human repos remain private.
+
 ---
 
 ## 2026-04-29 — Marketing site lives in a separate repo

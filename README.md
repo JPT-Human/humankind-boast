@@ -2,9 +2,9 @@
 
 A Chrome extension by [Human Kind](https://thehumankind.co/boast/) that mocks you out of LinkedIn during the hours you said you'd be working.
 
-## Status
-
-Live in the Chrome Web Store. Current version is in `manifest.json`.
+- **Live** in the Chrome Web Store. Current version is in `manifest.json`.
+- **Source** at [github.com/JPT-Human/humankind-boast](https://github.com/JPT-Human/humankind-boast).
+- **Security policy** in [`SECURITY.md`](./SECURITY.md).
 
 ## Local install (development)
 

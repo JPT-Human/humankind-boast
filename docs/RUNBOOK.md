@@ -137,11 +137,13 @@ Rare but possible (Google sometimes delists for vague policy reasons; appeals ar
 
 ### The repo is lost or corrupted
 
-The repo is currently local-only. **TODO: push to GitHub under JPT-Human/humankind-boast and enable branch protection.** Until that's done:
+The canonical home is [github.com/JPT-Human/humankind-boast](https://github.com/JPT-Human/humankind-boast) (public). Restore by cloning:
 
-- The submitted zip in the Web Store dashboard contains everything that ships at runtime, except `docs/`, `marketing/`, `preview/`, `screenshots/`, `brand/`, `README.md`, and `CLAUDE.md`.
-- Time Machine on the local machine should hold a backup. Verify by checking the path is included.
-- Once the repo is on GitHub, this section becomes "clone from origin".
+```
+git clone https://github.com/JPT-Human/humankind-boast.git ~/humankind-boast
+```
+
+Branch protection on `main` blocks force-pushes and deletions, so the GitHub copy can't be silently destroyed. The Web Store-submitted zips are a secondary fallback (they contain runtime files only, not docs or source comments).
 
 ### The Web Store developer account is lost
 
@@ -169,7 +171,7 @@ LinkedIn occasionally changes URL structure. If the redirect rule stops matching
 
 | Thing | Location |
 | --- | --- |
-| Source code | `~/humankind-boast/` (local only currently) |
+| Source code | [github.com/JPT-Human/humankind-boast](https://github.com/JPT-Human/humankind-boast) (public) and `~/humankind-boast/` locally |
 | Live extension | Chrome Web Store, listing managed via [Developer Dashboard](https://chrome.google.com/webstore/devconsole) |
 | Marketing pages | `~/humankind-site/src/pages/boast/` deployed via Netlify to `thehumankind.co/boast/` |
 | User settings | On each user's device under `chrome.storage.sync`. **Never** on any Human Kind server. |
@@ -182,7 +184,7 @@ LinkedIn occasionally changes URL structure. If the redirect rule stops matching
 
 **User data:** Lives only on user devices via `chrome.storage.sync`. Synced through the user's Google account. Human Kind has zero copies and zero ability to restore. This is by design and is the privacy promise.
 
-**Source code:** Local only. Time Machine is the only backup until the repo is on GitHub.
+**Source code:** Public on GitHub at JPT-Human/humankind-boast, with branch protection blocking force-push and deletion. Local clone at `~/humankind-boast/` is the working copy. Time Machine on the local machine adds a third layer.
 
 **Listing assets (icons, screenshots, descriptions):** Source of truth is this repo. Re-uploaded to the Store dashboard on each version release.
 
